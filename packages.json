@@ -10,6 +10,11 @@
     },
 
     {
+        "package": "vclust",
+        "url": "https://bitbucket.org/bklamer/vclust"
+    },
+
+    {
         "package": "bkbase",
         "url": "https://bitbucket.org/bklamer/bkbase"
     },
