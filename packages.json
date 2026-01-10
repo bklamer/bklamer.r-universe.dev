@@ -12,5 +12,10 @@
     {
         "package": "bkbase",
         "url": "https://bitbucket.org/bklamer/bkbase"
+    },
+
+    {
+        "package": "bkcheck",
+        "url": "https://bitbucket.org/bklamer/bkcheck"
     }
 ]
