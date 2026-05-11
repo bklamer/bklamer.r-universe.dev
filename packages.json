@@ -22,5 +22,10 @@
     {
         "package": "bkcheck",
         "url": "https://bitbucket.org/bklamer/bkcheck"
+    },
+
+    {
+        "package": "bkmodel",
+        "url": "https://bitbucket.org/bklamer/bkmodel"
     }
 ]
