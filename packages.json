@@ -10,6 +10,11 @@
     },
 
     {
+        "package": "prsladder",
+        "url": "https://bitbucket.org/bklamer/prsladder"
+    },
+
+    {
         "package": "vclust",
         "url": "https://bitbucket.org/bklamer/vclust"
     },
